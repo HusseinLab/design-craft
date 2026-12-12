@@ -16,6 +16,14 @@ Design Craft helps coding agents design, implement and critique interfaces, moti
 
 ## Install v0.1.0
 
+To install from the repository with the [Skills CLI](https://github.com/vercel-labs/skills), run this in your project and choose your client when prompted.
+
+```sh
+npx skills add HusseinLab/design-craft --skill design-craft
+```
+
+For the exact v0.1.0 release, use the ZIP instead.
+
 Extract [`design-craft-v0.1.0.zip`](https://github.com/HusseinLab/design-craft/releases/download/v0.1.0/design-craft-v0.1.0.zip) into the skills directory for **one** scope below. Alternatively, copy the [design-craft folder](design-craft/) from the repository and place the root [LICENSE](LICENSE) inside the copy. Preserve any existing installation before replacing it.
 
 | Client | Project directory | Personal directory | Invoke |
