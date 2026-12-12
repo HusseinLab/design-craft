@@ -1,14 +1,22 @@
-# Design Craft
+# ![Design Craft by HusseinLab — An agent skill for interfaces, motion and data stories](assets/wordmark.png)
+
+[![v0.1.0 · MIT](assets/release.png)](https://github.com/HusseinLab/design-craft/releases/tag/v0.1.0)  **[Install](#install-v010)** · [Try it](#try-it) · [Catalogue](design-craft/references/catalogue-index.md) · [Evaluation](#what-we-tested) · [Credits](#credits-and-licence)
 
 A booking request times out. Should the button say **Retry save** or **Check status**?
 
 If the booking might already exist, a second save could create a duplicate. Keep the draft and keyboard focus, explain the uncertainty and check the original request. That’s the kind of design decision this skill helps an agent make.
 
+![A booking save gets no reply. The same button offers Check status, checks the original request and shows Saved only after confirmation.](assets/booking.gif)
+
+*Illustration · [Four stills](assets/booking.png) · [Replay](assets/booking.gif)*
+
+The button stays in place while the action changes. The moving dots mean work is pending. The check mark appears only after confirmation. This original animation illustrates [error recovery](design-craft/references/interaction-design.md) and [button states](design-craft/references/micro-interactions.md). It was created for this page, independently of the experiments below.
+
 Design Craft helps coding agents design, implement and critique interfaces, motion graphics and data stories. It pairs visual choices like type hierarchy and composition with practical checks for interaction states, accessibility and motion. The [catalogue](design-craft/references/catalogue-index.md) covers 127 techniques in 15 categories. The agent selects the ones that fit the task.
 
 ## Install v0.1.0
 
-Extract `design-craft-v0.1.0.zip` into the skills directory for **one** scope below. Alternatively, copy the [design-craft folder](design-craft/) from the repository and place the root [LICENSE](LICENSE) inside the copy. Preserve any existing installation before replacing it.
+Extract [`design-craft-v0.1.0.zip`](https://github.com/HusseinLab/design-craft/releases/download/v0.1.0/design-craft-v0.1.0.zip) into the skills directory for **one** scope below. Alternatively, copy the [design-craft folder](design-craft/) from the repository and place the root [LICENSE](LICENSE) inside the copy. Preserve any existing installation before replacing it.
 
 | Client | Project directory | Personal directory | Invoke |
 | --- | --- | --- | --- |
